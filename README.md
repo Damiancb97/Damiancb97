@@ -8,6 +8,9 @@
   <a href="https://www.linkedin.com/in/damiancb">
     <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
+  <a href="https://damiancb.com">
+    <img alt="Portfolio" src="https://img.shields.io/badge/damiancb.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white">
+  </a>
 </p>
 
 ---
@@ -269,6 +272,7 @@ learning — the work I'd actually point at is above.
 
 ## Get in touch
 
+- **Portfolio** — [damiancb.com](https://damiancb.com)
 - **LinkedIn** — [linkedin.com/in/damiancb](https://www.linkedin.com/in/damiancb)
 
 Open to talking about backend architecture, Spring Boot, and anything involving making a slow
